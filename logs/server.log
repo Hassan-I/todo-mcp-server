@@ -1,0 +1,14 @@
+2026-06-06 23:12:27,161 INFO     csv_todo_mcp — Server starting on 127.0.0.1:8000 | csv=./data/todo.csv | log=./logs/server.log
+2026-06-06 23:45:05,287 INFO     csv_todo_mcp.tool_handlers — add_task called: description='Buy milk' status='todo'
+2026-06-06 23:45:05,295 INFO     csv_todo_mcp.tool_handlers — Task appended → data\todo.csv (at 2026-06-06T20:45:05.293011+00:00)
+2026-06-06 23:46:19,219 INFO     csv_todo_mcp.tool_handlers — add_task called: description='Call Alice' status='todo'
+2026-06-06 23:46:19,233 INFO     csv_todo_mcp.tool_handlers — Task appended → data\todo.csv (at 2026-06-06T20:46:19.231009+00:00)
+2026-06-06 23:55:56,210 INFO     csv_todo_mcp — Server starting on 127.0.0.1:8000 | csv=./data/todo.csv | log=./logs/server.log
+2026-06-07 00:43:21,416 INFO     csv_todo_mcp.tool_handlers — add_task called: description='buy milk' status='todo'
+2026-06-07 01:02:12,135 INFO     csv_todo_mcp.tool_handlers — add_task called: description='buy milk' status='todo'
+2026-06-07 01:02:12,141 INFO     csv_todo_mcp.tool_handlers — Task appended → data\todo.csv (at 2026-06-06T22:02:12.139456+00:00)
+2026-06-07 01:02:37,853 INFO     csv_todo_mcp.tool_handlers — add_task called: description='Go to the gym' status='todo'
+2026-06-07 01:02:37,855 INFO     csv_todo_mcp.tool_handlers — Task appended → data\todo.csv (at 2026-06-06T22:02:37.855379+00:00)
+2026-06-07 01:20:41,751 INFO     csv_todo_mcp — Server starting on 127.0.0.1:8000 | csv=./data/todo.csv | log=./logs/server.log
+2026-06-07 01:22:09,449 INFO     csv_todo_mcp.tool_handlers — add_task called: description='Meeting on 8/6/2026' status='todo'
+2026-06-07 01:22:09,454 INFO     csv_todo_mcp.tool_handlers — Task appended → data\todo.csv (at 2026-06-06T22:22:09.452956+00:00)
